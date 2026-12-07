@@ -86,10 +86,14 @@ impl GreeterTheme {
     }
 
     /// Toggle clock
-    pub fn toggle_clock(&mut self) { self.show_clock = !self.show_clock; }
+    pub fn toggle_clock(&mut self) {
+        self.show_clock = !self.show_clock;
+    }
 
     /// Toggle user list
-    pub fn toggle_user_list(&mut self) { self.show_user_list = !self.show_user_list; }
+    pub fn toggle_user_list(&mut self) {
+        self.show_user_list = !self.show_user_list;
+    }
 
     /// Serialize to config
     pub fn to_config(&self) -> String {
@@ -111,7 +115,9 @@ pub struct MdmThemeEngine {
 
 impl MdmThemeEngine {
     /// Create new engine
-    pub fn new() -> Self { Self::default() }
+    pub fn new() -> Self {
+        Self::default()
+    }
 
     /// Load theme (legacy compat)
     pub fn load_theme(name: &str) -> GreeterTheme {
@@ -120,7 +126,9 @@ impl MdmThemeEngine {
 
     /// Register theme
     pub fn register(&mut self, theme: GreeterTheme) -> bool {
-        if self.themes.iter().any(|t| t.name == theme.name) { return false; }
+        if self.themes.iter().any(|t| t.name == theme.name) {
+            return false;
+        }
         self.themes.push(theme);
         true
     }
@@ -136,11 +144,15 @@ impl MdmThemeEngine {
 
     /// Get active theme
     pub fn active(&self) -> Option<&GreeterTheme> {
-        self.active.as_ref().and_then(|n| self.themes.iter().find(|t| &t.name == n))
+        self.active
+            .as_ref()
+            .and_then(|n| self.themes.iter().find(|t| &t.name == n))
     }
 
     /// List themes
-    pub fn list(&self) -> &[GreeterTheme] { &self.themes }
+    pub fn list(&self) -> &[GreeterTheme] {
+        &self.themes
+    }
 
     /// Default themes
     pub fn with_defaults() -> Self {
@@ -158,7 +170,12 @@ mod tests {
 
     #[test]
     fn test_greeter_animation() {
-        let anims = vec![GreeterAnimation::None, GreeterAnimation::FadeIn, GreeterAnimation::Slide, GreeterAnimation::Zoom];
+        let anims = vec![
+            GreeterAnimation::None,
+            GreeterAnimation::FadeIn,
+            GreeterAnimation::Slide,
+            GreeterAnimation::Zoom,
+        ];
         assert_eq!(anims.len(), 4);
     }
 
