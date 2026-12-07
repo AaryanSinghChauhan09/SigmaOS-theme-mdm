@@ -170,7 +170,7 @@ mod tests {
 
     #[test]
     fn test_greeter_animation() {
-        let anims = vec![
+        let anims = [
             GreeterAnimation::None,
             GreeterAnimation::FadeIn,
             GreeterAnimation::Slide,
