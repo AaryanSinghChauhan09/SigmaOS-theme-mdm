@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-theme-mdm — Display manager (MDM/SDDM/GDM) theme for SigmaOS.
 
 /// Greeter theme
