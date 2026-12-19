@@ -1,6 +1,6 @@
 ---
 name: sigmaos-theme-mdm-maintenance
-description: Maintain SigmaOS-theme-mdm (system): Greeter (MDM) theme pack
+description: "Maintain SigmaOS-theme-mdm (system): Greeter (MDM) theme pack"
 ---
 
 # SigmaOS-theme-mdm Maintenance & Parity Skill
