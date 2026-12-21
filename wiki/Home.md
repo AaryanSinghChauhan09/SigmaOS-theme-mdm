@@ -4,7 +4,7 @@ Greeter (MDM) theme pack
 
 ## Overview
 
-`SigmaOS-theme-mdm` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-theme-mdm` — Greeter (MDM) theme pack. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
