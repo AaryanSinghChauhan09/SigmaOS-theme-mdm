@@ -5,5 +5,9 @@ description = "Greeter (MDM) theme pack"
 contracts = ['theme-mdm', 'greeter-theme-engine', 'html5-greeter-loader']
 upstream_inspirations = ['https://github.com/linuxmint/mdm-themes']
 
+[contract]
+provides = ["sigmaos-theme-mdm"]
+depends_on = []
+
 [maturity]
 status = "implemented"
