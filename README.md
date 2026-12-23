@@ -1,9 +1,9 @@
 # SigmaOS-theme-mdm
 
 - **Description:** Greeter (MDM) theme pack
-- **Language:** Rust · **Maturity:** implemented
+- **Language:** Rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 1 source file(s), ~242 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Provides:** `sigmaos-theme-mdm`
 
 ## Quick start
