@@ -4,6 +4,7 @@
 - **Language:** Rust · **Maturity:** implemented
 - **Implementation:** Rust crate — 1 source file(s), ~242 non-empty LOC
 - **Tests:** none detected
+- **Provides:** `sigmaos-theme-mdm`
 
 ## Quick start
 
