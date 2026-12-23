@@ -2,6 +2,7 @@
 name = "SigmaOS-theme-mdm"
 tier = 3
 description = "Greeter (MDM) theme pack"
+language = "rust"
 license = "GPL-3.0-or-later"
 contracts = ['theme-mdm', 'greeter-theme-engine', 'html5-greeter-loader']
 upstream_inspirations = ['https://github.com/linuxmint/mdm-themes']
@@ -12,3 +13,4 @@ depends_on = []
 
 [maturity]
 status = "Implemented"
+test_evidence = "component-ci workflow runs fmt/clippy/build/test"
