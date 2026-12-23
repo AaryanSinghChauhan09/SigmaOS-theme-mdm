@@ -10,4 +10,4 @@ provides = ["sigmaos-theme-mdm"]
 depends_on = []
 
 [maturity]
-status = "implemented"
+status = "Implemented"
