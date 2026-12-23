@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-theme-mdm` code, tests, manifests, or
 | **Language** | unknown |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 3 |
-| **Provides** | None declared |
+| **Provides** | "sigmaos-theme-mdm" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
