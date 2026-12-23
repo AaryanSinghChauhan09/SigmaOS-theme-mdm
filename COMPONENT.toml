@@ -5,7 +5,7 @@ description = "Greeter (MDM) theme pack"
 language = "rust"
 license = "GPL-3.0-or-later"
 contracts = ['theme-mdm', 'greeter-theme-engine', 'html5-greeter-loader']
-upstream_inspirations = ['https://github.com/linuxmint/mdm-themes']
+upstream = ["https://github.com/linuxmint/mdm-themes"]
 
 [contract]
 provides = ["sigmaos-theme-mdm"]
